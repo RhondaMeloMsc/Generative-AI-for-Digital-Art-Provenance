@@ -1,0 +1,11 @@
+{
+  "name": "MelOrchid AI #1",
+  "description": "AI-generated fine art by MelOrchid \u2014 sample asset",
+  "image": "ipfs://REPLACE_WITH_IMAGE_CID",
+  "attributes": [
+    {
+      "trait_type": "Continuity",
+      "value": "Balloons + Velvet Shadows"
+    }
+  ]
+}

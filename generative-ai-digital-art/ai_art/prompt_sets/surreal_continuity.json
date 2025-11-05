@@ -1,0 +1,20 @@
+{
+  "theme": "Surreal Continuity",
+  "palette": [
+    "porcelain white",
+    "charcoal",
+    "rose gold"
+  ],
+  "motifs": [
+    "balloons",
+    "mist",
+    "museum lighting",
+    "velvet shadows"
+  ],
+  "lighting": "soft, gallery-grade",
+  "continuity_rules": [
+    "keep lighting consistent across series",
+    "repeat a motif at least once every three images",
+    "avoid harsh saturation; prefer timeless finish"
+  ]
+}

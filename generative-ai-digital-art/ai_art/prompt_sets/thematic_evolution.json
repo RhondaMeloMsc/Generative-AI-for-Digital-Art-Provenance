@@ -1,0 +1,30 @@
+{
+  "theme": "Thematic Evolution",
+  "chapters": [
+    {
+      "id": 1,
+      "keywords": [
+        "silk",
+        "mirror",
+        "orchid"
+      ]
+    },
+    {
+      "id": 2,
+      "keywords": [
+        "gold leaf",
+        "rain",
+        "echo"
+      ]
+    },
+    {
+      "id": 3,
+      "keywords": [
+        "marble",
+        "ember",
+        "stillness"
+      ]
+    }
+  ],
+  "style": "ultra realistic, soft cinematic, film grain minimal"
+}
